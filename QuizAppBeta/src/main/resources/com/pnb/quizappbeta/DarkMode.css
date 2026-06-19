@@ -1,0 +1,33 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Jun 19, 2026, 2:59:22 PM
+    Author     : admin
+*/
+.Containers {
+    -fx-background-color: #121212;
+    -fx-alignment: center;
+    -fx-spacing: 15;
+}
+
+.Title {
+    -fx-font-family: "Verdana";
+    -fx-font-size: 24pt;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.Button {
+    -fx-background-color: #333333;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Verdana";
+    -fx-font-size: 14pt;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.Button:hover {
+    -fx-background-color: #444444;
+}
